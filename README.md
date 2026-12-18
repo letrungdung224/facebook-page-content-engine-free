@@ -1,2 +1,22 @@
-# facebook-page-content-engine-free
-Free version of the Facebook Page Content Engine skill. Pro version available on Agensi.
+# Facebook Page Content Engine — Free Starter
+
+Turn one product or project into 30 days of Facebook Page posts: hooks, formats, captions and a posting calendar.
+
+**English:** A free starter edition by Le Trung Dung: the core workflow and checklist. The Pro edition on Agensi adds the full playbook, scoring rubric, templates, worked examples and a validator script.
+
+**Tiếng Việt:** Bản khởi đầu miễn phí của Lê Trung Dũng: quy trình cốt lõi và danh sách kiểm tra. Bản Pro trên Agensi có thêm playbook đầy đủ, thang điểm, mẫu biểu, ví dụ làm thật và script kiểm tra.
+
+## Core workflow
+1. Define one audience and one promise the Page repeats
+2. Split content into four pillars: teach, prove, story, offer
+3. Write hooks from real customer questions, not slogans
+4. Rotate formats: text, photo, short video, question post
+5. Batch a week of captions in one sitting
+6. Review reach and saves weekly; double down on the best pillar
+
+## Deliverables
+- 30-day posting calendar
+- Caption templates per pillar
+- Hook bank from customer questions
+
+MIT licence. Contributions welcome — see CONTRIBUTING.md.
