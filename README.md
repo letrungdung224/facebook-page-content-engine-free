@@ -20,3 +20,8 @@ Turn one product or project into 30 days of Facebook Page posts: hooks, formats,
 - Hook bank from customer questions
 
 MIT licence. Contributions welcome — see CONTRIBUTING.md.
+
+## Download
+
+`GITHUB-FACEBOOK-PAGE-CONTENT-ENGINE-FREE-V1-1-3.zip` — the current free package (v1.1.3, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
+
